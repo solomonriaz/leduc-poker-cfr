@@ -1,0 +1,698 @@
+{
+ "leduc": {
+  "information_sets": 936,
+  "public_decision_nodes": 186,
+  "uniform_exploitability": 2.373611111111111
+ },
+ "kuhn": {
+  "information_sets": 12,
+  "uniform_exploitability": 0.45833333333333326
+ },
+ "full_width": {
+  "cfr": {
+   "curve": [
+    {
+     "iteration": 10,
+     "seconds": 0.4,
+     "exploitability": 0.9270185719676691,
+     "current_exploitability": 1.1843429874913483
+    },
+    {
+     "iteration": 30,
+     "seconds": 1.33,
+     "exploitability": 0.38355713683301174,
+     "current_exploitability": 1.1250069078059337
+    },
+    {
+     "iteration": 100,
+     "seconds": 4.08,
+     "exploitability": 0.17303431192082636,
+     "current_exploitability": 1.3664153914304524
+    },
+    {
+     "iteration": 300,
+     "seconds": 9.69,
+     "exploitability": 0.08175636065240131,
+     "current_exploitability": 2.057846570446615
+    },
+    {
+     "iteration": 1000,
+     "seconds": 28.05,
+     "exploitability": 0.03981335432296039,
+     "current_exploitability": 1.328264094438143
+    },
+    {
+     "iteration": 3000,
+     "seconds": 73.32,
+     "exploitability": 0.02009435314240411,
+     "current_exploitability": 1.6991659496308116
+    },
+    {
+     "iteration": 10000,
+     "seconds": 232.93,
+     "exploitability": 0.010033134436075494,
+     "current_exploitability": 1.0260818718332425
+    }
+   ],
+   "game_value": -0.08701155818404818
+  },
+  "cfr+": {
+   "curve": [
+    {
+     "iteration": 10,
+     "seconds": 0.37,
+     "exploitability": 0.6104389015904068,
+     "current_exploitability": 0.4598661771411825
+    },
+    {
+     "iteration": 30,
+     "seconds": 1.16,
+     "exploitability": 0.0817692540896685,
+     "current_exploitability": 0.14476555831823448
+    },
+    {
+     "iteration": 100,
+     "seconds": 3.85,
+     "exploitability": 0.013415994975853829,
+     "current_exploitability": 0.04819841126820315
+    },
+    {
+     "iteration": 300,
+     "seconds": 12.47,
+     "exploitability": 0.002297244822627831,
+     "current_exploitability": 0.01420499861417382
+    },
+    {
+     "iteration": 1000,
+     "seconds": 44.44,
+     "exploitability": 0.00024039485016726092,
+     "current_exploitability": 0.00981928285971384
+    },
+    {
+     "iteration": 3000,
+     "seconds": 137.75,
+     "exploitability": 3.7014829770892765e-05,
+     "current_exploitability": 0.003421296329918014
+    },
+    {
+     "iteration": 10000,
+     "seconds": 569.42,
+     "exploitability": 7.24795344428375e-06,
+     "current_exploitability": 0.0030528229138266777
+    }
+   ],
+   "game_value": -0.08560633358781086
+  },
+  "linear": {
+   "curve": [
+    {
+     "iteration": 10,
+     "seconds": 0.46,
+     "exploitability": 0.7210651557072445,
+     "current_exploitability": 0.8829443881023333
+    },
+    {
+     "iteration": 30,
+     "seconds": 1.48,
+     "exploitability": 0.1447978251852729,
+     "current_exploitability": 0.826326885483245
+    },
+    {
+     "iteration": 100,
+     "seconds": 4.99,
+     "exploitability": 0.034489791585089344,
+     "current_exploitability": 0.740558614282906
+    },
+    {
+     "iteration": 300,
+     "seconds": 14.55,
+     "exploitability": 0.017714088646799686,
+     "current_exploitability": 0.8104033638541598
+    },
+    {
+     "iteration": 1000,
+     "seconds": 47.64,
+     "exploitability": 0.006106383988957728,
+     "current_exploitability": 0.35099492629664797
+    },
+    {
+     "iteration": 3000,
+     "seconds": 161.06,
+     "exploitability": 0.0019929186046153263,
+     "current_exploitability": 0.27375170286831435
+    },
+    {
+     "iteration": 10000,
+     "seconds": 584.66,
+     "exploitability": 0.0008948633371539672,
+     "current_exploitability": 0.2709280925372917
+    }
+   ],
+   "game_value": -0.08562001817929243
+  },
+  "dcfr": {
+   "curve": [
+    {
+     "iteration": 10,
+     "seconds": 0.94,
+     "exploitability": 0.778802046996202,
+     "current_exploitability": 0.858848176971921
+    },
+    {
+     "iteration": 30,
+     "seconds": 2.77,
+     "exploitability": 0.06377842416216209,
+     "current_exploitability": 0.3032429402868635
+    },
+    {
+     "iteration": 100,
+     "seconds": 6.3,
+     "exploitability": 0.007756932998291208,
+     "current_exploitability": 0.13330551705360222
+    },
+    {
+     "iteration": 300,
+     "seconds": 16.11,
+     "exploitability": 0.0009037588796490109,
+     "current_exploitability": 0.04212322455962704
+    },
+    {
+     "iteration": 1000,
+     "seconds": 68.04,
+     "exploitability": 0.00015216490521452464,
+     "current_exploitability": 0.018069160216642663
+    },
+    {
+     "iteration": 3000,
+     "seconds": 174.26,
+     "exploitability": 2.51396900819989e-05,
+     "current_exploitability": 0.005434875097902622
+    },
+    {
+     "iteration": 10000,
+     "seconds": 666.6,
+     "exploitability": 6.0715416313750215e-06,
+     "current_exploitability": 0.005440168889905034
+    }
+   ],
+   "game_value": -0.08560642633842047
+  }
+ },
+ "reference": {
+  "solver": "dcfr",
+  "iterations": 10000,
+  "exploitability": 6.0715416313750215e-06,
+  "game_value_player0": -0.08560642633842047,
+  "best_response_values": [
+   -0.08559993159405135,
+   0.0856120746773141
+  ]
+ },
+ "monte_carlo": {
+  "es-mccfr": {
+   "runs": [
+    [
+     {
+      "iteration": 10,
+      "seconds": 0.02,
+      "nodes_touched": 415,
+      "exploitability": 2.253302994295185
+     },
+     {
+      "iteration": 30,
+      "seconds": 0.08,
+      "nodes_touched": 1197,
+      "exploitability": 2.2090225622736983
+     },
+     {
+      "iteration": 100,
+      "seconds": 0.24,
+      "nodes_touched": 4273,
+      "exploitability": 2.4189646780409158
+     },
+     {
+      "iteration": 300,
+      "seconds": 0.63,
+      "nodes_touched": 12590,
+      "exploitability": 1.978375242368699
+     },
+     {
+      "iteration": 1000,
+      "seconds": 1.84,
+      "nodes_touched": 41540,
+      "exploitability": 1.2126764511028552
+     },
+     {
+      "iteration": 3000,
+      "seconds": 5.42,
+      "nodes_touched": 129504,
+      "exploitability": 0.709411147079642
+     },
+     {
+      "iteration": 10000,
+      "seconds": 17.91,
+      "nodes_touched": 424764,
+      "exploitability": 0.2871057533701478
+     },
+     {
+      "iteration": 30000,
+      "seconds": 66.76,
+      "nodes_touched": 1252698,
+      "exploitability": 0.146498167865595
+     },
+     {
+      "iteration": 100000,
+      "seconds": 195.63,
+      "nodes_touched": 4074737,
+      "exploitability": 0.08194960048040889
+     }
+    ],
+    [
+     {
+      "iteration": 10,
+      "seconds": 0.02,
+      "nodes_touched": 436,
+      "exploitability": 2.6178096064814813
+     },
+     {
+      "iteration": 30,
+      "seconds": 0.09,
+      "nodes_touched": 1296,
+      "exploitability": 2.7258339936272207
+     },
+     {
+      "iteration": 100,
+      "seconds": 0.25,
+      "nodes_touched": 4191,
+      "exploitability": 2.5753819518954417
+     },
+     {
+      "iteration": 300,
+      "seconds": 0.72,
+      "nodes_touched": 12991,
+      "exploitability": 2.2152309007460285
+     },
+     {
+      "iteration": 1000,
+      "seconds": 2.07,
+      "nodes_touched": 41978,
+      "exploitability": 1.292574275246589
+     },
+     {
+      "iteration": 3000,
+      "seconds": 5.72,
+      "nodes_touched": 122264,
+      "exploitability": 0.6642247799271186
+     },
+     {
+      "iteration": 10000,
+      "seconds": 21.86,
+      "nodes_touched": 410097,
+      "exploitability": 0.306338504959817
+     },
+     {
+      "iteration": 30000,
+      "seconds": 55.86,
+      "nodes_touched": 1226689,
+      "exploitability": 0.13674797736301691
+     },
+     {
+      "iteration": 100000,
+      "seconds": 169.26,
+      "nodes_touched": 4059438,
+      "exploitability": 0.07592333498165622
+     }
+    ],
+    [
+     {
+      "iteration": 10,
+      "seconds": 0.01,
+      "nodes_touched": 431,
+      "exploitability": 2.5311231262340943
+     },
+     {
+      "iteration": 30,
+      "seconds": 0.07,
+      "nodes_touched": 1231,
+      "exploitability": 2.4536289884938522
+     },
+     {
+      "iteration": 100,
+      "seconds": 0.21,
+      "nodes_touched": 3880,
+      "exploitability": 2.4700723524257486
+     },
+     {
+      "iteration": 300,
+      "seconds": 0.55,
+      "nodes_touched": 11886,
+      "exploitability": 2.200506519753016
+     },
+     {
+      "iteration": 1000,
+      "seconds": 1.68,
+      "nodes_touched": 41465,
+      "exploitability": 1.3100125313874134
+     },
+     {
+      "iteration": 3000,
+      "seconds": 5.17,
+      "nodes_touched": 133669,
+      "exploitability": 0.6787803981276206
+     },
+     {
+      "iteration": 10000,
+      "seconds": 16.72,
+      "nodes_touched": 430654,
+      "exploitability": 0.32159725638385017
+     },
+     {
+      "iteration": 30000,
+      "seconds": 48.69,
+      "nodes_touched": 1252771,
+      "exploitability": 0.15016804440181988
+     },
+     {
+      "iteration": 100000,
+      "seconds": 153.41,
+      "nodes_touched": 4092548,
+      "exploitability": 0.06748845747742406
+     }
+    ]
+   ]
+  },
+  "es-mccfr-linear": {
+   "runs": [
+    [
+     {
+      "iteration": 10,
+      "seconds": 0.01,
+      "nodes_touched": 365,
+      "exploitability": 2.692295060194569
+     },
+     {
+      "iteration": 30,
+      "seconds": 0.07,
+      "nodes_touched": 1149,
+      "exploitability": 2.62173849728716
+     },
+     {
+      "iteration": 100,
+      "seconds": 0.2,
+      "nodes_touched": 3846,
+      "exploitability": 2.489987596524474
+     },
+     {
+      "iteration": 300,
+      "seconds": 0.52,
+      "nodes_touched": 11982,
+      "exploitability": 1.9097875110755975
+     },
+     {
+      "iteration": 1000,
+      "seconds": 1.58,
+      "nodes_touched": 40523,
+      "exploitability": 1.1398258174276077
+     },
+     {
+      "iteration": 3000,
+      "seconds": 4.65,
+      "nodes_touched": 124195,
+      "exploitability": 0.545631551441393
+     },
+     {
+      "iteration": 10000,
+      "seconds": 15.18,
+      "nodes_touched": 411810,
+      "exploitability": 0.21014548393366084
+     },
+     {
+      "iteration": 30000,
+      "seconds": 44.09,
+      "nodes_touched": 1225067,
+      "exploitability": 0.1296308169567651
+     },
+     {
+      "iteration": 100000,
+      "seconds": 148.18,
+      "nodes_touched": 4066173,
+      "exploitability": 0.07027765535837645
+     }
+    ],
+    [
+     {
+      "iteration": 10,
+      "seconds": 0.02,
+      "nodes_touched": 436,
+      "exploitability": 2.62074089758567
+     },
+     {
+      "iteration": 30,
+      "seconds": 0.09,
+      "nodes_touched": 1285,
+      "exploitability": 2.680251150011446
+     },
+     {
+      "iteration": 100,
+      "seconds": 0.23,
+      "nodes_touched": 4173,
+      "exploitability": 2.139974172301036
+     },
+     {
+      "iteration": 300,
+      "seconds": 0.55,
+      "nodes_touched": 12408,
+      "exploitability": 2.2727507871725097
+     },
+     {
+      "iteration": 1000,
+      "seconds": 1.62,
+      "nodes_touched": 40126,
+      "exploitability": 1.1794457642268448
+     },
+     {
+      "iteration": 3000,
+      "seconds": 4.8,
+      "nodes_touched": 123079,
+      "exploitability": 0.6011475074291025
+     },
+     {
+      "iteration": 10000,
+      "seconds": 16.27,
+      "nodes_touched": 414951,
+      "exploitability": 0.2366301799539269
+     },
+     {
+      "iteration": 30000,
+      "seconds": 48.82,
+      "nodes_touched": 1245952,
+      "exploitability": 0.12722888259103088
+     },
+     {
+      "iteration": 100000,
+      "seconds": 160.06,
+      "nodes_touched": 4114846,
+      "exploitability": 0.08568555159349002
+     }
+    ],
+    [
+     {
+      "iteration": 10,
+      "seconds": 0.02,
+      "nodes_touched": 431,
+      "exploitability": 2.53396661196813
+     },
+     {
+      "iteration": 30,
+      "seconds": 0.08,
+      "nodes_touched": 1230,
+      "exploitability": 2.4263526753884883
+     },
+     {
+      "iteration": 100,
+      "seconds": 0.23,
+      "nodes_touched": 4183,
+      "exploitability": 2.5953414513174797
+     },
+     {
+      "iteration": 300,
+      "seconds": 0.6,
+      "nodes_touched": 12844,
+      "exploitability": 2.0139518637863087
+     },
+     {
+      "iteration": 1000,
+      "seconds": 1.76,
+      "nodes_touched": 42180,
+      "exploitability": 1.2513687650221232
+     },
+     {
+      "iteration": 3000,
+      "seconds": 5.1,
+      "nodes_touched": 128154,
+      "exploitability": 0.5414893845254094
+     },
+     {
+      "iteration": 10000,
+      "seconds": 16.5,
+      "nodes_touched": 417614,
+      "exploitability": 0.24237222716842247
+     },
+     {
+      "iteration": 30000,
+      "seconds": 47.86,
+      "nodes_touched": 1224837,
+      "exploitability": 0.12128546178026517
+     },
+     {
+      "iteration": 100000,
+      "seconds": 162.33,
+      "nodes_touched": 4109087,
+      "exploitability": 0.07847978048800001
+     }
+    ]
+   ]
+  }
+ },
+ "deep_cfr": {
+  "config": {
+   "iterations": 100,
+   "traversals": 1000,
+   "train_steps": 750,
+   "batch": 1024,
+   "hidden": 64
+  },
+  "runs": [
+   {
+    "seed": 0,
+    "curve": [
+     {
+      "iteration": 1,
+      "traversals_per_player": 1000,
+      "seconds": 19.4,
+      "current_exploitability": 1.0,
+      "exact_average_exploitability": 1.0
+     },
+     {
+      "iteration": 3,
+      "traversals_per_player": 3000,
+      "seconds": 53.2,
+      "current_exploitability": 1.6776112403144938,
+      "exact_average_exploitability": 1.4032364359069007
+     },
+     {
+      "iteration": 10,
+      "traversals_per_player": 10000,
+      "seconds": 137.9,
+      "current_exploitability": 0.9382049032421278,
+      "exact_average_exploitability": 0.4883636037881511
+     },
+     {
+      "iteration": 25,
+      "traversals_per_player": 25000,
+      "seconds": 354.1,
+      "current_exploitability": 0.6428896215577554,
+      "exact_average_exploitability": 0.285691521219207
+     },
+     {
+      "iteration": 30,
+      "traversals_per_player": 30000,
+      "seconds": 424.4,
+      "current_exploitability": 0.717802062600526,
+      "exact_average_exploitability": 0.1846231160883504
+     },
+     {
+      "iteration": 50,
+      "traversals_per_player": 50000,
+      "seconds": 643.6,
+      "current_exploitability": 1.4108494526733297,
+      "exact_average_exploitability": 0.20551395944627165
+     },
+     {
+      "iteration": 75,
+      "traversals_per_player": 75000,
+      "seconds": 721.8,
+      "current_exploitability": 1.042147376202047,
+      "exact_average_exploitability": 0.17615403159558857
+     },
+     {
+      "iteration": 100,
+      "traversals_per_player": 100000,
+      "seconds": 803.9,
+      "current_exploitability": 1.6240421664250952,
+      "exact_average_exploitability": 0.18272577029354356
+     }
+    ],
+    "policy_network_exploitability": 0.1784555563299761,
+    "exact_average_exploitability": 0.18272577029354356,
+    "vs_dcfr_chips_per_hand": -0.04241467110676672,
+    "seconds": 809.8
+   },
+   {
+    "seed": 1,
+    "curve": [
+     {
+      "iteration": 1,
+      "traversals_per_player": 1000,
+      "seconds": 3.0,
+      "current_exploitability": 1.0,
+      "exact_average_exploitability": 1.0
+     },
+     {
+      "iteration": 3,
+      "traversals_per_player": 3000,
+      "seconds": 9.1,
+      "current_exploitability": 1.8672632018926436,
+      "exact_average_exploitability": 1.5548641935441485
+     },
+     {
+      "iteration": 10,
+      "traversals_per_player": 10000,
+      "seconds": 31.1,
+      "current_exploitability": 0.7535316950250874,
+      "exact_average_exploitability": 0.5643836537088481
+     },
+     {
+      "iteration": 25,
+      "traversals_per_player": 25000,
+      "seconds": 77.8,
+      "current_exploitability": 0.9662961805292218,
+      "exact_average_exploitability": 0.295367458921257
+     },
+     {
+      "iteration": 30,
+      "traversals_per_player": 30000,
+      "seconds": 92.9,
+      "current_exploitability": 0.9796949000440444,
+      "exact_average_exploitability": 0.26836824581538804
+     },
+     {
+      "iteration": 50,
+      "traversals_per_player": 50000,
+      "seconds": 160.6,
+      "current_exploitability": 1.500094296174797,
+      "exact_average_exploitability": 0.2168646881440522
+     },
+     {
+      "iteration": 75,
+      "traversals_per_player": 75000,
+      "seconds": 313.8,
+      "current_exploitability": 0.9223325324298639,
+      "exact_average_exploitability": 0.13866862168589553
+     },
+     {
+      "iteration": 100,
+      "traversals_per_player": 100000,
+      "seconds": 468.7,
+      "current_exploitability": 2.412840613074511,
+      "exact_average_exploitability": 0.13710593271381408
+     }
+    ],
+    "policy_network_exploitability": 0.16995499092356542,
+    "exact_average_exploitability": 0.13710593271381408,
+    "vs_dcfr_chips_per_hand": -0.03587835963787492,
+    "seconds": 479.0
+   }
+  ]
+ }
+}
