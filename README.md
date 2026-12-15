@@ -1,5 +1,7 @@
 # leduc-poker-cfr
 
+[![tests](https://github.com/solomonriaz/leduc-poker-cfr/actions/workflows/tests.yml/badge.svg)](https://github.com/solomonriaz/leduc-poker-cfr/actions/workflows/tests.yml)
+
 Six ways to compute a Nash equilibrium for Leduc hold'em, all written from
 scratch and all scored by **exact exploitability**: how many chips per hand
 a perfect opponent could win against the strategy. The solvers are four
