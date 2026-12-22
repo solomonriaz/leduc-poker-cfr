@@ -13,6 +13,11 @@ private card each, a public card after the first betting round, raises of
 2 then 4 chips, and 936 information sets. That is small enough to compute
 best responses exactly, so nothing here is estimated by playing games.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/results-dark.svg">
+  <img src="assets/results-light.svg" alt="CFR+ and DCFR get over 1,000 times closer to perfect play than CFR. Line chart: Chips per hand a perfect opponent could still win. Lower is better. Both axes are logarithmic.">
+</picture>
+
 ## The engine
 
 - **Public tree, vectorised over cards** (`src/game.py`, `src/solver.py`).
